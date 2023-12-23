@@ -27,7 +27,7 @@ The New Menu Library is designed to simplify the process of creating interactive
 - Support for various player interactions, such as clicks and chat input.
 - Flexible constraint system for defining conditions and behaviors.
 - Stateful icons for dynamic menu elements.
-- Integration with the MenuManager for easy menu registration and handling.
+- Integration with multiple platforms, whether on Sponge, Folia, or Spigot/Paper.
 
 ## Documentation
 
