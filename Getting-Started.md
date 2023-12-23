@@ -2,10 +2,6 @@
 
 ## Installation
 
-To start using The New Menu Library in your project, follow these installation steps:
-
-1. Add The New Menu Library to your project's dependencies.
-
 The New Menu Library uses maven for dependency management.
 
 Repository:
@@ -69,8 +65,6 @@ Sponge API Version 8+ Dependency:
     <scope>compile</scope>
 </dependency>
 ```
-
-2. Make sure to include the library in your plugin's dependencies.
 
 ## Example Usage
 
