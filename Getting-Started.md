@@ -1,4 +1,4 @@
-# Getting Started
+## Table of Contents
 
 1. [Installation](#installation)
 2. [Example Usage](#example-usage)
