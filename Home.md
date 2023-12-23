@@ -56,9 +56,11 @@ We welcome contributions from the community! Whether it's bug fixes, feature enh
 1. Fork the repository.
 2. Create a branch for your changes.
 3. Make your changes and commit them with clear messages.
-4. Push your branch to your fork.
-5. Submit a pull request.
+4. Make sure your code follows the TNE Java Style [guidelines](https://github.com/TheNewEconomy/Coding-Style/tree/main/java).
+5. Push your branch to your fork.
+6. Submit a pull request.
+7. Agree to the CLA in your Pull Request
 
 ## License
 
-This library is licensed under the GNU Affero General Public License (AGPL-3.0). See the [LICENSE](LICENSE) file for details.
+This library is licensed under the GNU Affero General Public License (AGPL-3.0). See the [LICENSE](https://github.com/TheNewEconomy/TNML/blob/main/license.md) file for details.
