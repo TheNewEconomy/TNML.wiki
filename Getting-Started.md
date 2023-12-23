@@ -1,5 +1,8 @@
 # Getting Started
 
+1. [Installation](#installation)
+2. [Example Usage](#example-usage)
+
 ## Installation
 
 The New Menu Library uses maven for dependency management.
