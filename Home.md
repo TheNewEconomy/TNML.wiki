@@ -5,9 +5,9 @@ Welcome to the documentation for The New Menu Library! This library provides a p
 ## Table of Contents
 
 1. [Overview](#overview)
-2. [Getting Started](#getting-started)
-    - [Installation](#installation)
-    - [Example Usage](#example-usage)
+2. [Getting Started](https://github.com/TheNewEconomy/TNML/wiki/Getting-Started)
+    - [Installation](https://github.com/TheNewEconomy/TNML/wiki/Getting-Started#installation)
+    - [Example Usage](https://github.com/TheNewEconomy/TNML/wiki/Getting-Started#example-usage)
 3. [Features](#features)
 4. [Documentation](#documentation)
     - [Menu](#menu)
