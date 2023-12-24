@@ -130,11 +130,16 @@ public class BukkitTNML extends JavaPlugin implements Listener {
                                             .withSlot(new SlotPos(2, 6))
                                             .withConstraint(IconStringConstraints.ICON_MESSAGE, "Please type: hello")
                                             .withActions(new ChatAction(callback -> {
-                                              Optional<MenuViewer> viewer = MenuManager.instance().findViewer(callback.getPlayer().identifier());
+
+                                              if(!callback.getMessage().equalsIgnoreCase("hello")) {
+                                                //Make the player type their message again since they didn't type hello.
+                                                return false;
+                                              }
+
+                                              final Optional<MenuViewer> viewer = MenuManager.instance().findViewer(callback.getPlayer().identifier());
                                               if (viewer.isPresent()) {
                                                 viewer.get().addData("example-data", callback.getMessage());
                                               }
-                                              System.out.println("Chat Input: " + callback.getMessage());
                                               return true;
                                             }))
                                             .build()
