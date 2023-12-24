@@ -21,14 +21,6 @@ Welcome to the documentation for The New Menu Library! This library provides a p
 
 The New Menu Library is designed to simplify the process of creating interactive menus and UIs in Minecraft plugins. It provides a clean and intuitive API for constructing menus, defining icons, and handling player interactions. Whether you're a seasoned developer or new to plugin development, this library aims to enhance the user experience by making menu creation easy and enjoyable.
 
-## Features
-
-- Easy menu and icon creation with a builder pattern.
-- Support for various player interactions, such as clicks and chat input.
-- Flexible constraint system for defining conditions and behaviors.
-- Stateful icons for dynamic menu elements.
-- Integration with multiple platforms, whether on Sponge, Folia, or Spigot/Paper.
-
 ## Documentation
 
 ### Menu
