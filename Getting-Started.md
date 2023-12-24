@@ -141,8 +141,7 @@ public class BukkitTNML extends JavaPlugin implements Listener {
                                                 viewer.get().addData("example-data", callback.getMessage());
                                               }
                                               return true;
-                                            }))
-                                            .build()
+                                            })).build()
                             ).build()
             )
             .build();
