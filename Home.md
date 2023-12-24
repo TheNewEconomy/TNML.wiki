@@ -8,13 +8,13 @@ Welcome to the documentation for The New Menu Library! This library provides a p
 2. [Getting Started](https://github.com/TheNewEconomy/TNML/wiki/Getting-Started)
     - [Installation](https://github.com/TheNewEconomy/TNML/wiki/Getting-Started#installation)
     - [Example Usage](https://github.com/TheNewEconomy/TNML/wiki/Getting-Started#example-usage)
-3. [Features](#features)
+3. [Features](https://github.com/TheNewEconomy/TNML/wiki/Features#overview)
 4. [Documentation](#documentation)
     - [Menu](#menu)
     - [Icon](#icon)
     - [MenuBuilder](#menubuilder)
     - [IconBuilder](#iconbuilder)
-5. [Contributing](#contributing)
+5. [Contributing](https://github.com/TheNewEconomy/TNML/wiki/Contributing)
 6. [License](#license)
 
 ## Overview
@@ -40,18 +40,6 @@ The `MenuBuilder` class is a builder for creating instances of the `Menu` class.
 The `IconBuilder` class is a builder for creating instances of the `Icon` class. It provides methods for setting icon properties, adding actions, and applying constraints.
 
 For detailed documentation and usage examples, refer to the specific class documentation.
-
-## Contributing
-
-We welcome contributions from the community! Whether it's bug fixes, feature enhancements, or documentation improvements, feel free to submit pull requests.
-
-1. Fork the repository.
-2. Create a branch for your changes.
-3. Make your changes and commit them with clear messages.
-4. Make sure your code follows the TNE Java Style [guidelines](https://github.com/TheNewEconomy/Coding-Style/tree/main/java).
-5. Push your branch to your fork.
-6. Submit a pull request.
-7. Agree to the CLA in your Pull Request
 
 ## License
 
