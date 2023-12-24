@@ -9,11 +9,7 @@ Welcome to the documentation for The New Menu Library! This library provides a p
     - [Installation](https://github.com/TheNewEconomy/TNML/wiki/Getting-Started#installation)
     - [Example Usage](https://github.com/TheNewEconomy/TNML/wiki/Getting-Started#example-usage)
 3. [Features](https://github.com/TheNewEconomy/TNML/wiki/Features#overview)
-4. [Documentation](#documentation)
-    - [Menu](#menu)
-    - [Icon](#icon)
-    - [MenuBuilder](#menubuilder)
-    - [IconBuilder](#iconbuilder)
+4. [Structure](#documentation)
 5. [Contributing](https://github.com/TheNewEconomy/TNML/wiki/Contributing)
 6. [License](#license)
 
